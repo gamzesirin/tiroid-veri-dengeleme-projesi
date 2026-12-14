@@ -1,0 +1,182 @@
+{
+  "ham_kayit": 3772,
+  "ham_etiket": {
+    "negative": 3481,
+    "compensated hypothyroid": 194,
+    "primary hypothyroid": 95,
+    "secondary hypothyroid": 2
+  },
+  "silinen_kopya": 61,
+  "kayit": 3711,
+  "pozitif": 291,
+  "eksik": {
+    "age": 2,
+    "TSH": 309,
+    "T3": 709,
+    "TT4": 171,
+    "T4U": 327,
+    "FTI": 325,
+    "sex": 149
+  },
+  "gelistirme": 2968,
+  "gelistirme_pozitif": 233,
+  "test": 743,
+  "test_pozitif": 58,
+  "surumler": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "imblearn": "0.14.2",
+    "ctgan": "0.13.0",
+    "torch": "2.15.0"
+  }
+}
+SECIM (yalniz dogrulama): {'yontem': 'RAO', 'oran': 1.0, 'aile': 'RF', 'ayar': 'yaprak=1', 'pr_auc_ort': 0.9892152403466115, 'pr_auc_ss': 0.01162134031829615, 'esik': 0.5833333333333334, 'duy_esik': 0.9656652360515021, 'kes_esik': 0.9698275862068966, 'f1_esik': 0.967741935483871, 'n_sentetik': 2001.6}
+{
+  "secilen": {
+    "yontem": "RAO",
+    "oran": 1.0,
+    "aile": "RF",
+    "ayar": "yaprak=1"
+  },
+  "test_yaygınlik": 0.07806191117092867,
+  "secilen_eksi_orijinal_test_pr_auc": {
+    "fark": -0.00029222676797202585,
+    "alt": -0.0016958733747880483,
+    "ust": 2.220446049250313e-16
+  },
+  "teste_bakarak_secim": {
+    "en_iyi_test_yapilandirma": {
+      "yontem": "Orijinal",
+      "oran": 0.0,
+      "aile": "RF",
+      "ayar": "yaprak=1"
+    },
+    "en_iyi_test_pr_auc": 1.0000000000000002,
+    "dogrulama_secimi_test_pr_auc": 0.9997077732320282,
+    "bootstrap_ort_maks": 1.0,
+    "bootstrap_ort_secilen": 0.9996988483009318,
+    "bootstrap_iyimserlik": 0.00030115169906835967,
+    "iyimserlik_alt": 0.0,
+    "iyimserlik_ust": 0.0016958733747882704,
+    "dogrulama_test_siralama_spearman": 0.9058991819672508
+  },
+  "aile_bazinda_teste_bakarak_secim": {
+    "LR": {
+      "dogrulama_secimi": {
+        "yontem": "Orijinal",
+        "oran": 0.0,
+        "aile": "LR",
+        "ayar": "C=10"
+      },
+      "dogrulama_pr_auc": 0.9401627978363101,
+      "dogrulama_secimi_test_pr_auc": 0.9624951201911753,
+      "teste_gore_en_iyi": {
+        "yontem": "SMOTENC",
+        "oran": 1.0,
+        "aile": "LR",
+        "ayar": "C=1"
+      },
+      "teste_gore_en_iyi_pr_auc": 0.9789772196578227,
+      "gozlenen_fark": 0.01648209946664736,
+      "bootstrap_iyimserlik": 0.019576505818743827,
+      "iyimserlik_alt": 0.0011612890017757033,
+      "iyimserlik_ust": 0.05272198480697301
+    },
+    "RF": {
+      "dogrulama_secimi": {
+        "yontem": "RAO",
+        "oran": 1.0,
+        "aile": "RF",
+        "ayar": "yaprak=1"
+      },
+      "dogrulama_pr_auc": 0.9892152403466115,
+      "dogrulama_secimi_test_pr_auc": 0.9997077732320282,
+      "teste_gore_en_iyi": {
+        "yontem": "Orijinal",
+        "oran": 0.0,
+        "aile": "RF",
+        "ayar": "yaprak=1"
+      },
+      "teste_gore_en_iyi_pr_auc": 1.0000000000000002,
+      "gozlenen_fark": 0.00029222676797202585,
+      "bootstrap_iyimserlik": 0.00030115169906835896,
+      "iyimserlik_alt": 0.0,
+      "iyimserlik_ust": 0.0016958733747882704
+    },
+    "MLP": {
+      "dogrulama_secimi": {
+        "yontem": "SMOTENC",
+        "oran": 1.0,
+        "aile": "MLP",
+        "ayar": "64-32"
+      },
+      "dogrulama_pr_auc": 0.9598592396655031,
+      "dogrulama_secimi_test_pr_auc": 0.977261480842482,
+      "teste_gore_en_iyi": {
+        "yontem": "RAO",
+        "oran": 0.5,
+        "aile": "MLP",
+        "ayar": "64-32"
+      },
+      "teste_gore_en_iyi_pr_auc": 0.9830603564642221,
+      "gozlenen_fark": 0.005798875621740085,
+      "bootstrap_iyimserlik": 0.00978458627107276,
+      "iyimserlik_alt": 0.0021832833706685317,
+      "iyimserlik_ust": 0.02191937066201057
+    }
+  },
+  "sentetik": {
+    "gercek_pozitif": {
+      "negatif_hormon": 0.0,
+      "gozlenen_aralik_disi": 0.0,
+      "gebe_erkek": 0.0,
+      "gebe_50_yas_ustu": 0.0,
+      "olculmedi_ama_deger_var": 0.0,
+      "fti_tutarsiz_%10": 0.004807692307692308,
+      "fti_n": 208,
+      "tsh_olculmus_ve_6dan_kucuk": 0.008583690987124463,
+      "tsh_olculmemis": 0.0,
+      "n": 233,
+      "en_yakin_medyan": 0.011661609641218696,
+      "en_yakin_p5": 0.0036404671026764373
+    },
+    "SMOTENC": {
+      "negatif_hormon": 0.0,
+      "gozlenen_aralik_disi": 0.0,
+      "gebe_erkek": 0.0,
+      "gebe_50_yas_ustu": 0.0,
+      "olculmedi_ama_deger_var": 0.04196642685851319,
+      "fti_tutarsiz_%10": 0.0070921985815602835,
+      "fti_n": 2256,
+      "tsh_olculmus_ve_6dan_kucuk": 0.008792965627498001,
+      "tsh_olculmemis": 0.0,
+      "n": 2502,
+      "birebir_kopya": 0.0,
+      "en_yakin_medyan": 0.0045720539166249265,
+      "en_yakin_p5": 0.000386622894661483,
+      "gercekten_daha_yakin": 0.9428457234212629,
+      "rf_pozitif_der": 0.9928057553956835
+    },
+    "CTGAN": {
+      "negatif_hormon": 0.07753796962430055,
+      "gozlenen_aralik_disi": 0.14308553157474022,
+      "gebe_erkek": 0.0,
+      "gebe_50_yas_ustu": 0.0,
+      "olculmedi_ama_deger_var": 0.3513189448441247,
+      "fti_tutarsiz_%10": 0.9186763881099271,
+      "fti_n": 1783,
+      "tsh_olculmus_ve_6dan_kucuk": 0.06155075939248601,
+      "tsh_olculmemis": 0.0,
+      "n": 2502,
+      "birebir_kopya": 0.0,
+      "en_yakin_medyan": 0.028805664643921126,
+      "en_yakin_p5": 0.01009357517914742,
+      "gercekten_daha_yakin": 0.08832933653077538,
+      "rf_pozitif_der": 0.8964828137490009
+    }
+  },
+  "gelistirme_pozitif": 233
+}
+.venv/bin/python deney.py  631.48s user 11.46s system 451% cpu 2:22.43 total

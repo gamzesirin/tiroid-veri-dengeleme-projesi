@@ -1,0 +1,34 @@
+{
+  "ham_kayit": 3772,
+  "ham_etiket": {
+    "negative": 3481,
+    "compensated hypothyroid": 194,
+    "primary hypothyroid": 95,
+    "secondary hypothyroid": 2
+  },
+  "silinen_kopya": 61,
+  "kayit": 3711,
+  "pozitif": 291,
+  "eksik": {
+    "age": 2,
+    "TSH": 309,
+    "T3": 709,
+    "TT4": 171,
+    "T4U": 327,
+    "FTI": 325,
+    "sex": 149
+  },
+  "gelistirme": 2968,
+  "gelistirme_pozitif": 233,
+  "test": 743,
+  "test_pozitif": 58,
+  "surumler": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "imblearn": "0.14.2",
+    "ctgan": "0.13.0",
+    "torch": "2.15.0"
+  }
+}
